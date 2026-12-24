@@ -1,0 +1,103 @@
+/* Krug dana – javna stranica. Bez vanjskih datoteka, kolačića i praćenja. */
+:root {
+  --podloga-1: #F0E4C3;
+  --podloga-2: #E6D6AE;
+  --ploca: #FBF6E9;
+  --rub: #E3D3AC;
+  --tekst: #2B2A25;
+  --priguseno: #5E5747;
+  --zelena: #3F7D4E;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--podloga-1), var(--podloga-2)) fixed;
+  color: var(--tekst);
+  font-family: Nunito, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.okvir {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+header.glava {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+header.glava img { width: 64px; height: 64px; flex: none; }
+
+header.glava .naziv {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+}
+
+header.glava .podnaslov { margin: 0; color: var(--priguseno); font-size: 15px; }
+
+nav.jezik {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+
+nav.jezik a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--rub);
+  border-radius: 14px;
+  background: var(--ploca);
+  color: var(--zelena);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+nav.jezik a:hover, nav.jezik a:focus-visible { border-color: var(--zelena); }
+
+section.kartica {
+  background: var(--ploca);
+  border: 1px solid var(--rub);
+  border-radius: 18px;
+  padding: 20px 20px 8px;
+  margin-bottom: 20px;
+}
+
+h1 { font-size: 24px; line-height: 1.25; margin: 0 0 12px; font-weight: 800; }
+h2 { font-size: 19px; line-height: 1.3; margin: 24px 0 8px; font-weight: 800; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+
+a { color: var(--zelena); font-weight: 700; }
+
+.priguseno { color: var(--priguseno); font-size: 15px; }
+
+.gumb {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 14px;
+  background: var(--zelena);
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 14px;
+}
+
+footer { color: var(--priguseno); font-size: 14px; text-align: center; }
