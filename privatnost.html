@@ -27,27 +27,38 @@
 
   <section class="kartica" id="hrvatski">
     <h1>Pravila privatnosti</h1>
-    <p class="priguseno">Vrijede od 24. 12. 2026.</p>
+    <p class="priguseno">Vrijede od 25. 12. 2026.</p>
 
     <p>Krug dana je kalendar za Android. Ova pravila objašnjavaju koje podatke aplikacija koristi, gdje ih čuva i kako ih možete obrisati.</p>
 
     <h2>Ukratko</h2>
     <ul>
-      <li>Svi podaci koje upišete čuvaju se samo na vašem mobitelu.</li>
-      <li>Autor aplikacije nema pristup vašim podacima. Aplikacija nema vlastiti poslužitelj, korisničke račune, oglase ni alate za praćenje i analitiku.</li>
-      <li>Podaci napuštaju mobitel samo kad to sami zatražite: kad uključite sigurnosnu kopiju na vlastiti Google Drive ili kad tražite mjesto na karti.</li>
+      <li>Svi podaci koje upišete i dokumenti koje priložite čuvaju se samo na vašem mobitelu.</li>
+      <li>Autor aplikacije nema pristup vašim podacima. Aplikacija nema vlastiti poslužitelj, korisničke račune ni oglase i ne prati što u njoj radite.</li>
+      <li>Podaci napuštaju mobitel samo kad to sami zatražite: kad uključite sigurnosnu kopiju na vlastiti Google Drive, kad tražite mjesto na karti ili kad prilog podijelite drugoj aplikaciji.</li>
+      <li>Skeniranje dokumenata i prepoznavanje teksta rade na mobitelu; sadržaj dokumenata pritom se nikamo ne šalje. Googleove komponente koje to rade šalju Googleu samo tehničke podatke o svom radu (vidi „Prilozi, skener i prepoznavanje teksta”).</li>
     </ul>
 
     <h2>Podaci koje aplikacija čuva na mobitelu</h2>
-    <p>Aplikacija u svojoj bazi na mobitelu čuva ono što sami upišete: osobe (ime, po želji telefon i datum rođenja), događaje, smjene, teme, iznose, lokacije, napomene, podsjetnike i postavke. Ti se podaci ne šalju autoru aplikacije ni bilo kome drugome.</p>
+    <p>Aplikacija na mobitelu čuva ono što sami upišete i dodate: osobe (ime, po želji telefon i datum rođenja), događaje, smjene, teme, iznose, lokacije, napomene, podsjetnike, priloge (dokumente i fotografije uz događaje te tekst prepoznat u njima) i postavke. Ti se podaci ne šalju autoru aplikacije ni bilo kome drugome.</p>
+
+    <h2>Prilozi, skener i prepoznavanje teksta</h2>
+    <ul>
+      <li>Uz događaj možete priložiti skenirani dokument, fotografiju ili datoteku. Aplikacija u svoju mapu na mobitelu sprema kopiju, a izvornik ostaje gdje je bio. Fotografiju i datoteku birate u prozoru sustava, pa aplikacija dobiva samo ono što odaberete; pristup svim vašim fotografijama i datotekama ne traži.</li>
+      <li>Skenira Googleov skener dokumenata, dio Google Play usluga na vašem mobitelu. Kameru pritom koristi on: Krug dana ne traži dopuštenje za kameru i od skenera dobiva samo gotov PDF. Pri prvoj uporabi Google Play usluge mogu s interneta preuzeti dio potreban za skeniranje.</li>
+      <li>Tekst u priloženim dokumentima prepoznaje se na mobitelu (Googleov ML Kit), da ih pretraga može pronaći po riječima. Dokumenti, fotografije i prepoznati tekst ne šalju se Googleu ni bilo kome drugome. Prepoznati tekst čuva se u bazi aplikacije na mobitelu.</li>
+      <li>ML Kit šalje Googleu tehničke podatke o svom radu: podatke o uređaju (proizvođač, model, verzija sustava), o aplikaciji (naziv paketa i verzija), oznaku instalacije koja nije namijenjena prepoznavanju korisnika ni uređaja, mjerenja brzine, postavke te veličinu ulaza i izlaza, vrstu događaja i kodove pogrešaka. Google ih koristi za dijagnostiku i statistiku uporabe; šalju se šifrirano i ne prosljeđuju se trećim stranama. Pojedinosti su na stranici <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</li>
+      <li>Kad dodirnete „Podijeli” ili „Otvori u drugoj aplikaciji”, kopija priloga predaje se aplikaciji koju odaberete.</li>
+    </ul>
 
     <h2>Sigurnosna kopija na Google Driveu</h2>
     <p>Sigurnosna kopija na Google Drive isključena je dok je sami ne uključite. Kad je uključite, prijavljujete se svojim Google računom i dopuštate aplikaciji pristup pod nazivom „drive.file”. To znači:</p>
     <ul>
       <li>aplikacija na vašem Google Driveu može vidjeti, stvarati i mijenjati <strong>samo datoteke koje je sama napravila</strong>; ostale vaše datoteke ne vidi;</li>
       <li>aplikacija napravi mapu „Krug dana” i u nju sprema kopije svojih podataka (zip-datoteke) – najviše jednom dnevno, kad se nešto promijenilo, ili kad dodirnete „Napravi kopiju sada”;</li>
-      <li>aplikacija te datoteke čita samo kad vi odaberete vraćanje podataka iz kopije;</li>
-      <li>aplikacija čuva zadnjih 10 kopija; starije premješta u smeće vašeg Drivea;</li>
+      <li>ako ste uz događaje dodali priloge (dokumente i fotografije), aplikacija ih šalje u podmapu „Prilozi”, svaki jednom – dok ne odlučite drukčije, samo preko Wi-Fi mreže; u aplikaciji možete dopustiti i mobilne podatke;</li>
+      <li>kopije podataka aplikacija čita samo kad vi odaberete vraćanje podataka iz kopije; prilog kojeg nema na mobitelu (primjerice nakon vraćanja podataka na novom mobitelu) sama preuzme iz podmape „Prilozi”;</li>
+      <li>aplikacija čuva zadnjih 10 kopija podataka; starije premješta u smeće vašeg Drivea;</li>
       <li>aplikacija pročita adresu e-pošte vašeg Google računa samo zato da na ekranu pokaže koji je račun povezan; adresa se čuva samo na mobitelu.</li>
     </ul>
     <p>Kopije se šalju izravno s vašeg mobitela na vaš Google Drive. Autor aplikacije ih ne prima i ne može ih vidjeti. Podaci dobiveni od Googlea ne koriste se ni za što drugo: ne dijele se ni s kim, ne prodaju se i ne koriste se za oglašavanje ni za učenje modela umjetne inteligencije.</p>
@@ -65,12 +76,15 @@
     <ul>
       <li><strong>Obavijesti i alarmi</strong> – za podsjetnike na događaje i smjene.</li>
       <li><strong>Lokacija</strong> (po želji) – samo za „Moja trenutna lokacija”.</li>
-      <li><strong>Internet</strong> – samo za sigurnosnu kopiju na Google Drive i traženje mjesta.</li>
+      <li><strong>Internet</strong> – za sigurnosnu kopiju na Google Drive i traženje mjesta; koriste ga i Googleove komponente za skeniranje i prepoznavanje teksta (preuzimanje dijela za skeniranje i tehnički podaci o radu).</li>
     </ul>
+    <p>Dopuštenje za kameru i pristup svim fotografijama i datotekama aplikacija ne traži.</p>
 
     <h2>Čuvanje i brisanje podataka</h2>
     <ul>
       <li>Podaci na mobitelu ostaju dok ih ne obrišete u aplikaciji, dok ne obrišete podatke aplikacije u postavkama mobitela ili dok aplikaciju ne uklonite.</li>
+      <li>Prilog koji uklonite u aplikaciji briše se s mobitela nakon što spremite događaj (datoteka dodana u posljednja 24 sata dan nakon dodavanja). Ako je već poslan na Google Drive, ondje ostaje u podmapi „Prilozi” dok ga sami ne obrišete.</li>
+      <li>Kopija u datoteku koju sami napravite („Kopija u datoteku”) sadrži i priloge, a nalazi se ondje gdje ste je spremili.</li>
       <li>Automatsku kopiju isključujete u aplikaciji: Sigurnosna kopija › „Isključi automatsku kopiju”. Kopije koje su već na Driveu ostaju dok ih sami ne obrišete na Google Driveu (mapa „Krug dana”).</li>
       <li>Pristup aplikacije svom Google računu možete u svakom trenutku opozvati na stranici <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
     </ul>
@@ -90,27 +104,38 @@
 
   <section class="kartica" id="english" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="priguseno">Effective from 24 December 2026.</p>
+    <p class="priguseno">Effective from 25 December 2026.</p>
 
     <p>Krug dana is a calendar app for Android. This policy explains what data the app uses, where the data is kept and how you can delete it.</p>
 
     <h2>In short</h2>
     <ul>
-      <li>All data you enter is stored only on your phone.</li>
-      <li>The author of the app has no access to your data. The app has no server of its own, no user accounts, no ads and no tracking or analytics tools.</li>
-      <li>Data leaves the phone only when you ask for it: when you turn on backup to your own Google Drive, or when you search for a place.</li>
+      <li>All data you enter and all documents you attach are stored only on your phone.</li>
+      <li>The author of the app has no access to your data. The app has no server of its own, no user accounts and no ads, and it does not track what you do in it.</li>
+      <li>Data leaves the phone only when you ask for it: when you turn on backup to your own Google Drive, when you search for a place, or when you share an attachment with another app.</li>
+      <li>Document scanning and text recognition run on the phone; the content of your documents is not sent anywhere. The Google components that do this work send Google only technical data about their own operation (see “Attachments, scanner and text recognition”).</li>
     </ul>
 
     <h2>Data the app stores on the phone</h2>
-    <p>The app keeps what you enter in its database on the phone: people (name and, optionally, phone number and date of birth), events, work shifts, topics, amounts, locations, notes, reminders and settings. This data is not sent to the author of the app or to anyone else.</p>
+    <p>The app keeps on the phone what you enter and add: people (name and, optionally, phone number and date of birth), events, work shifts, topics, amounts, locations, notes, reminders, attachments (documents and photos added to events, and the text recognised in them) and settings. This data is not sent to the author of the app or to anyone else.</p>
+
+    <h2>Attachments, scanner and text recognition</h2>
+    <ul>
+      <li>You can attach a scanned document, a photo or a file to an event. The app saves a copy in its own folder on the phone; the original stays where it was. You pick the photo or file in a system window, so the app receives only what you choose; it does not ask for access to all your photos and files.</li>
+      <li>Scanning is done by Google’s document scanner, a part of Google Play services on your phone. The scanner is what uses the camera: Krug dana does not ask for the camera permission and receives only the finished PDF. On first use, Google Play services may download the scanning component from the internet.</li>
+      <li>Text in attached documents is recognised on the phone (Google ML Kit) so that search can find them by words. Documents, photos and recognised text are not sent to Google or to anyone else. The recognised text is stored in the app’s database on the phone.</li>
+      <li>ML Kit sends Google technical data about its own operation: device information (manufacturer, model, system version), application information (package name and version), a per-installation identifier not intended to identify a user or device, performance measurements, configuration and the size of input and output, event type and error codes. Google uses it for diagnostics and usage analytics; it is encrypted in transit and is not transferred to third parties. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</li>
+      <li>When you tap “Podijeli” (Share) or “Otvori u drugoj aplikaciji” (Open in another app), a copy of the attachment is handed over to the app you choose.</li>
+    </ul>
 
     <h2>Backup to Google Drive</h2>
     <p>Backup to Google Drive is off until you turn it on. When you turn it on, you sign in with your Google account and grant the app the access called “drive.file”. This means:</p>
     <ul>
       <li>on your Google Drive the app can see, create and change <strong>only the files it has created itself</strong>; it cannot see your other files;</li>
       <li>the app creates a folder named “Krug dana” and saves copies of its own data (zip files) to it – at most once a day, when something has changed, or when you tap “Napravi kopiju sada” (Back up now);</li>
-      <li>the app reads those files only when you choose to restore data from a backup;</li>
-      <li>the app keeps the last 10 backups; older ones are moved to the trash of your Drive;</li>
+      <li>if you have added attachments (documents and photos) to events, the app sends them to the subfolder “Prilozi” (Attachments), each one once – over Wi-Fi only, unless you allow mobile data in the app;</li>
+      <li>the app reads the backups of its data only when you choose to restore data from a backup; an attachment that is missing on the phone (for example after restoring data on a new phone) is downloaded from the “Prilozi” subfolder automatically;</li>
+      <li>the app keeps the last 10 backups of its data; older ones are moved to the trash of your Drive;</li>
       <li>the app reads the email address of your Google account only to show on screen which account is connected; the address is stored only on the phone.</li>
     </ul>
     <p>Backups are sent directly from your phone to your Google Drive. The author of the app does not receive them and cannot see them. Data received from Google is not used for anything else: it is not shared with anyone, not sold, and not used for advertising or for training artificial-intelligence models.</p>
@@ -128,12 +153,15 @@
     <ul>
       <li><strong>Notifications and alarms</strong> – for reminders about events and work shifts.</li>
       <li><strong>Location</strong> (optional) – only for “My current location”.</li>
-      <li><strong>Internet</strong> – only for backup to Google Drive and for place search.</li>
+      <li><strong>Internet</strong> – for backup to Google Drive and for place search; it is also used by the Google components for scanning and text recognition (downloading the scanning component and technical data about their operation).</li>
     </ul>
+    <p>The app does not ask for the camera permission or for access to all your photos and files.</p>
 
     <h2>Keeping and deleting data</h2>
     <ul>
       <li>Data on the phone stays there until you delete it in the app, clear the app’s data in the phone’s settings, or uninstall the app.</li>
+      <li>An attachment you remove in the app is deleted from the phone after you save the event (a file added in the last 24 hours is deleted a day after it was added). If it has already been sent to Google Drive, it stays there in the “Prilozi” subfolder until you delete it yourself.</li>
+      <li>A backup file you make yourself (“Kopija u datoteku”, Backup to a file) also contains the attachments and is kept wherever you saved it.</li>
       <li>You turn automatic backup off in the app: Sigurnosna kopija (Backup) › “Isključi automatsku kopiju” (Turn off automatic backup). Backups already on Drive stay there until you delete them on Google Drive yourself (folder “Krug dana”).</li>
       <li>You can revoke the app’s access to your Google account at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
     </ul>
