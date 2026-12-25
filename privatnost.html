@@ -35,12 +35,14 @@
     <ul>
       <li>Svi podaci koje upišete i dokumenti koje priložite čuvaju se samo na vašem mobitelu.</li>
       <li>Autor aplikacije nema pristup vašim podacima. Aplikacija nema vlastiti poslužitelj, korisničke račune ni oglase i ne prati što u njoj radite.</li>
-      <li>Podaci napuštaju mobitel samo kad to sami zatražite: kad uključite sigurnosnu kopiju na vlastiti Google Drive, kad tražite mjesto na karti ili kad prilog podijelite drugoj aplikaciji.</li>
+      <li>Podaci napuštaju mobitel samo kad to sami zatražite: kad uključite sigurnosnu kopiju na vlastiti Google Drive, kad tražite mjesto na karti, kad bilježite put (adresa polazišta) ili kad prilog podijelite drugoj aplikaciji.</li>
+      <li>Put se preko GPS-a bilježi samo nakon što dodirnete „Polazak”, a sprema se samo na mobitelu i u vašoj sigurnosnoj kopiji.</li>
+      <li>Otisak prsta provjerava sam mobitel; aplikacija ga ne vidi i ne sprema.</li>
       <li>Skeniranje dokumenata i prepoznavanje teksta rade na mobitelu; sadržaj dokumenata pritom se nikamo ne šalje. Googleove komponente koje to rade šalju Googleu samo tehničke podatke o svom radu (vidi „Prilozi, skener i prepoznavanje teksta”).</li>
     </ul>
 
     <h2>Podaci koje aplikacija čuva na mobitelu</h2>
-    <p>Aplikacija na mobitelu čuva ono što sami upišete i dodate: osobe (ime, po želji telefon i datum rođenja), događaje, smjene, teme, iznose, lokacije, napomene, podsjetnike, priloge (dokumente i fotografije uz događaje te tekst prepoznat u njima) i postavke. Ti se podaci ne šalju autoru aplikacije ni bilo kome drugome.</p>
+    <p>Aplikacija na mobitelu čuva ono što sami upišete i dodate: osobe (ime, po želji telefon i datum rođenja), događaje, smjene, teme, iznose, lokacije, zabilježene putove, napomene, podsjetnike, priloge (dokumente i fotografije uz događaje te tekst prepoznat u njima) i postavke. Ti se podaci ne šalju autoru aplikacije ni bilo kome drugome.</p>
 
     <h2>Prilozi, skener i prepoznavanje teksta</h2>
     <ul>
@@ -68,14 +70,27 @@
     <h2>Lokacija i traženje mjesta</h2>
     <ul>
       <li>Kad uz događaj tražite mjesto po nazivu ili adresi, upisani tekst šalje se usluzi za traženje adresa ugrađenoj u Android (na većini mobitela to je Googleova usluga).</li>
-      <li>Vašu trenutnu lokaciju aplikacija očita samo jednom, kad dodirnete „Moja trenutna lokacija” i dopustite pristup lokaciji. Aplikacija ne prati lokaciju u pozadini.</li>
+      <li>Vašu trenutnu lokaciju aplikacija očita samo jednom, kad dodirnete „Moja trenutna lokacija” i dopustite pristup lokaciji.</li>
       <li>Kad dodirnete „Karte”, mjesto se predaje aplikaciji za karte na vašem mobitelu.</li>
     </ul>
+
+    <h2>Bilježenje puta (GPS)</h2>
+    <ul>
+      <li>Uz događaj teme Putovanje aplikacija bilježi prijeđeni put preko GPS-a, i to samo od dodira na „Polazak” do dodira na „Dolazak”. Dok put bilježi, na mobitelu se stalno vidi obavijest „Bilježenje puta”. Izvan toga aplikacija lokaciju ne prati.</li>
+      <li>Zabilježeni put (točke puta, kilometri, vrijeme polaska i dolaska) sprema se samo na mobitelu i, ako ste je uključili, u vašoj sigurnosnoj kopiji na Google Driveu. Autoru aplikacije ni bilo kome drugome ne šalje se.</li>
+      <li>Adresu polazišta aplikacija dobiva tako da koordinate prve točke puta pošalje usluzi za traženje adresa ugrađenoj u Android.</li>
+      <li>Kad dodirnete „Prikaži put u Google kartama”, polazak, dolazak i najviše osam točaka između predaju se Google kartama.</li>
+      <li>Put brišete u događaju („Obriši zabilježeni put”); briše se i kad obrišete događaj.</li>
+    </ul>
+
+    <h2>Zaključavanje otiskom prsta</h2>
+    <p>Ako uključite zaključavanje, aplikaciju ili pojedine teme otključavate otiskom prsta ili zaključavanjem zaslona mobitela (PIN, uzorak ili lozinka). Provjeru radi sam mobitel: aplikacija vaš otisak ni PIN ne vidi, ne sprema i nikamo ne šalje, nego od mobitela dobiva samo odgovor je li provjera uspjela.</p>
 
     <h2>Dopuštenja koja aplikacija traži</h2>
     <ul>
       <li><strong>Obavijesti i alarmi</strong> – za podsjetnike na događaje i smjene.</li>
-      <li><strong>Lokacija</strong> (po želji) – samo za „Moja trenutna lokacija”.</li>
+      <li><strong>Lokacija</strong> (po želji) – za „Moja trenutna lokacija” i za bilježenje puta. Dopuštenje za lokaciju u pozadini („Uvijek dopusti”) aplikacija ne traži.</li>
+      <li><strong>Otisak prsta</strong> (po želji) – za zaključavanje aplikacije ili tema.</li>
       <li><strong>Internet</strong> – za sigurnosnu kopiju na Google Drive i traženje mjesta; koriste ga i Googleove komponente za skeniranje i prepoznavanje teksta (preuzimanje dijela za skeniranje i tehnički podaci o radu).</li>
     </ul>
     <p>Dopuštenje za kameru i pristup svim fotografijama i datotekama aplikacija ne traži.</p>
@@ -112,12 +127,14 @@
     <ul>
       <li>All data you enter and all documents you attach are stored only on your phone.</li>
       <li>The author of the app has no access to your data. The app has no server of its own, no user accounts and no ads, and it does not track what you do in it.</li>
-      <li>Data leaves the phone only when you ask for it: when you turn on backup to your own Google Drive, when you search for a place, or when you share an attachment with another app.</li>
+      <li>Data leaves the phone only when you ask for it: when you turn on backup to your own Google Drive, when you search for a place, when you record a trip (the address of the starting point), or when you share an attachment with another app.</li>
+      <li>A trip is recorded by GPS only after you tap “Polazak” (Departure), and it is stored only on your phone and in your backup.</li>
+      <li>Your fingerprint is checked by the phone itself; the app neither sees nor stores it.</li>
       <li>Document scanning and text recognition run on the phone; the content of your documents is not sent anywhere. The Google components that do this work send Google only technical data about their own operation (see “Attachments, scanner and text recognition”).</li>
     </ul>
 
     <h2>Data the app stores on the phone</h2>
-    <p>The app keeps on the phone what you enter and add: people (name and, optionally, phone number and date of birth), events, work shifts, topics, amounts, locations, notes, reminders, attachments (documents and photos added to events, and the text recognised in them) and settings. This data is not sent to the author of the app or to anyone else.</p>
+    <p>The app keeps on the phone what you enter and add: people (name and, optionally, phone number and date of birth), events, work shifts, topics, amounts, locations, recorded trips, notes, reminders, attachments (documents and photos added to events, and the text recognised in them) and settings. This data is not sent to the author of the app or to anyone else.</p>
 
     <h2>Attachments, scanner and text recognition</h2>
     <ul>
@@ -145,14 +162,27 @@
     <h2>Location and place search</h2>
     <ul>
       <li>When you search for a place by name or address for an event, the text you type is sent to the address-lookup service built into Android (on most phones this is a Google service).</li>
-      <li>The app reads your current location only once, when you tap “Moja trenutna lokacija” (My current location) and allow access to location. The app does not track location in the background.</li>
+      <li>The app reads your current location only once, when you tap “Moja trenutna lokacija” (My current location) and allow access to location.</li>
       <li>When you tap “Karte” (Maps), the place is handed over to the maps app on your phone.</li>
     </ul>
+
+    <h2>Trip recording (GPS)</h2>
+    <ul>
+      <li>For an event with the topic Putovanje (Travel), the app records the route by GPS, and only from the moment you tap “Polazak” (Departure) until you tap “Dolazak” (Arrival). While it is recording, the notification “Bilježenje puta” (Recording the trip) is always shown on the phone. At any other time the app does not track your location.</li>
+      <li>The recorded trip (route points, distance, departure and arrival time) is stored only on the phone and, if you have turned it on, in your backup on Google Drive. It is not sent to the author of the app or to anyone else.</li>
+      <li>To get the address of the starting point, the app sends the coordinates of the first route point to the address-lookup service built into Android.</li>
+      <li>When you tap “Prikaži put u Google kartama” (Show the route in Google Maps), the departure point, the arrival point and up to eight points in between are handed over to Google Maps.</li>
+      <li>You delete a trip in the event (“Obriši zabilježeni put”, Delete the recorded trip); it is also deleted when you delete the event.</li>
+    </ul>
+
+    <h2>Fingerprint lock</h2>
+    <p>If you turn on the lock, you unlock the app or individual topics with your fingerprint or with your phone’s screen lock (PIN, pattern or password). The check is done by the phone itself: the app never sees, stores or sends your fingerprint or PIN; it only receives the phone’s answer whether the check succeeded.</p>
 
     <h2>Permissions the app asks for</h2>
     <ul>
       <li><strong>Notifications and alarms</strong> – for reminders about events and work shifts.</li>
-      <li><strong>Location</strong> (optional) – only for “My current location”.</li>
+      <li><strong>Location</strong> (optional) – for “My current location” and for trip recording. The app does not ask for background location access (“Allow all the time”).</li>
+      <li><strong>Fingerprint</strong> (optional) – for locking the app or topics.</li>
       <li><strong>Internet</strong> – for backup to Google Drive and for place search; it is also used by the Google components for scanning and text recognition (downloading the scanning component and technical data about their operation).</li>
     </ul>
     <p>The app does not ask for the camera permission or for access to all your photos and files.</p>
